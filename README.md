@@ -86,7 +86,7 @@ CryptoBank is an educational project designed for local testing. It has not been
 
 ## Credits
 
-Contract written in class for the Blockchain Accelerator course taught by José; this repository holds my copy of the exercise with added documentation.
+Contract written in class while following a Blockchain Accelerator course; this repository holds my copy of the exercise with added documentation.
 
 ## License
 
